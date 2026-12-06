@@ -227,7 +227,16 @@ plt.show()
 
 
 
+# SUMMARY 
 
+1. This experiment focuses on performing Feature Encoding and Feature Transformation on a given dataset.
+2. First, the dataset is loaded using Pandas and cleaned to remove unwanted or incorrect data.
+3. Different encoding techniques such as Label Encoding, Ordinal Encoding, Binary Encoding and One-Hot Encoding are applied.
+4. These techniques convert categorical data into numerical values for easier processing.
+5. Feature Transformation methods such as Log, Reciprocal, Square Root and Square transformations are performed.
+6. Power transformation techniques like Box-Cox and Yeo-Johnson are also used to handle skewed data.
+7. Quantile Transformation is applied to improve the data distribution, and graphs are used to compare the results.
+8. Finally, the transformed dataset is saved successfully for further analysis.
 
 
 
